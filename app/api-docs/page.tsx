@@ -217,7 +217,7 @@ export default function ApiDocs() {
         <div className="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
           <h3 className="font-semibold text-blue-900 mb-2">🔑 Admin Access</h3>
           <p className="text-sm text-blue-800">
-            Use the admin endpoints below to generate access codes. Your <code>ADMIN_SECRET_KEY</code> from <code>.env.local</code> is: <strong>XXXXXXXX</strong>
+            Use the admin endpoints below to generate access codes.
           </p>
         </div>
 
